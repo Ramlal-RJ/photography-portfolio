@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #3b3b3b;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Background image handling for the user to drop in */
+.bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/053/611/620/small/elegant-young-woman-in-wide-brimmed-hat-on-grey-background-concept-of-timeless-fashion-chic-style-classic-elegance-black-and-white-copy-space-copy-space-photo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+/* Header & Nav */
+a {
+    text-decoration: none;
+    color: #e4e4e4;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+}
+
+.logo-text {
+    font-family: 'Great Vibes', cursive, serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #fff;
+    margin-top: -5px;
+}
+
+.Navlinks ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.Navlinks a {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.Navlinks a.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    position: relative;
+    z-index: 10;
+}
+
+.left-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    /* Center the frame in the left half */
+    align-items: center;
+    height: 100%;
+}
+
+.square-frame {
+    width: 380px;
+    height: 350px;
+    border: 2px solid #fff;
+    position: relative;
+}
+
+.frame-text {
+    position: absolute;
+    bottom: -25px;
+    left: 30px;
+    font-size: 13px;
+    letter-spacing: 8px;
+    color: #fff;
+    font-weight: 500;
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Right Content */
+.right-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-block {
+    text-align: center;
+}
+
+.text-block h1 {
+    font-size: 44px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.text-block p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    color: #e4e4e4;
+}
+
+/* Button */
+.btn {
+    padding: 12px 35px;
+    border: 1px solid #fff;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 15px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Footer */
+footer {
+    padding: 30px 0;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.footer-icons i {
+    font-size: 16px;
+    color: #b0b0b0;
+    cursor: pointer;
+}
+
+footer p {
+    font-size: 12px;
+    color: #b0b0b0;
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1440px) {
+    /* Base fits well */
+}
+@media (max-width: 1024px) {
+    .Navlinks ul { gap: 20px; }
+    .square-frame { width: 300px; height: 300px; }
+    .frame-text { font-size: 12px; letter-spacing: 3px; margin-bottom: 10px;}
+    .text-block h1 { font-size: 38px; }
+}
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 20px; padding: 20px 5%; }
+    .Navlinks ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .hero-section { flex-direction: column; gap: 40px; padding: 40px 5%; }
+    .left-content, .right-content { width: 100%; }
+    .square-frame { width: 280px; height: 280px; }
+}
+@media (max-width: 425px) {
+    .Navlinks ul { flex-direction: column; align-items: center; gap: 10px; }
+    .text-block h1 { font-size: 32px; }
+    .text-block p { font-size: 15px; }
+    .square-frame { width: 80vw; height: 80vw; }
+}
+@media (max-width: 375px) {
+    .text-block h1 { font-size: 28px; }
+}
+@media (max-width: 320px) {
+    .text-block h1 { font-size: 24px; }
+    .btn { padding: 10px 25px; }
+}
